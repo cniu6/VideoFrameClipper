@@ -1,6 +1,6 @@
 # Video Frame Clipper (视频指定片段截图工具)
 
-![软件预览](screenshot.png)
+![软件预览](https://gh-proxy.com/https://raw.githubusercontent.com/cniu6/VideoFrameClipper/refs/heads/main/doc/%E6%88%AA%E5%9B%BE.png)
 
 这是一个基于 Python (PyQt6 + OpenCV) 开发的桌面应用程序，用于高效地浏览视频、标记关键帧、并批量导出指定区域的高清截图。
 
