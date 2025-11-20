@@ -1,5 +1,7 @@
 # Video Frame Clipper (视频指定片段截图工具)
 
+![软件预览](screenshot.png)
+
 这是一个基于 Python (PyQt6 + OpenCV) 开发的桌面应用程序，用于高效地浏览视频、标记关键帧、并批量导出指定区域的高清截图。
 
 ## ✨ 功能特性
@@ -51,6 +53,8 @@ python main.py
 
 本项目提供了一键打包脚本，方便分发给没有安装 Python 的用户使用。
 
+**注意**：作者的发布版本是在 Windows 11 环境下打包的。如果您使用的是其他系统（如 Win7/10 或 MacOS/Linux），建议克隆本仓库并在您自己的系统上进行编译打包，以确保最佳兼容性。
+
 1.  双击运行根目录下的 **`build_exe.bat`**。
 2.  脚本会自动安装 `pyinstaller` 并开始打包。
 3.  打包完成后，可执行文件位于 **`dist/VideoFrameClipper/VideoFrameClipper.exe`**。
@@ -63,4 +67,3 @@ python main.py
 ## 📝 注意事项
 *   如果在 Windows 上无法拖入文件，请确保不要以“管理员身份”运行程序/终端。
 *   导出图片默认保存在程序运行目录下的 `out/` 文件夹中。
-

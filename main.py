@@ -130,7 +130,7 @@ class MainWindow(QMainWindow):
         # 4. Info Footer
         self.status_bar = QStatusBar()
         self.setStatusBar(self.status_bar)
-        self.status_bar.showMessage("欢迎使用 | 仓库地址: https://github.com/your/repo | 使用说明: 空格播放/暂停, F/Enter打点, Ctrl+Z撤销")
+        self.status_bar.showMessage("欢迎使用 | 仓库地址: https://github.com/cniu6/VideoFrameClipper | 使用说明: 空格播放/暂停, F/Enter打点, Ctrl+Z撤销")
         self.status_bar.setStyleSheet("color: #aaaaaa; background-color: #222;")
         
         # Connect signals
